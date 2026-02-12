@@ -43,11 +43,11 @@ function resizeYesButton() {
 function generateMessage(noCount) {
   const messages = [
     "No",
-    "Are you sure?",
-    "Pookie please",
-    "Don't do this to me :(",
-    "You're breaking my heart",
-    "I'm gonna cry...",
+    "Sure ka?",
+    "Sige na lovey",
+    "Ayaw pud ko pasakita huhu",
+    "Di dagway ko love nimo :(",
+    "Okay, dili nalang ko mag Valentine's this year",
   ];
 
   const messageIndex = Math.min(noCount, messages.length - 1);
